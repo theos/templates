@@ -1,3 +1,5 @@
+use Cwd qw(abs_path);
+
 my $parent = abs_path();
 my $control = -f "$parent/control" ? "$parent/control" : "$parent/layout/DEBIAN/control";
 
